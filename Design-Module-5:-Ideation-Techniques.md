@@ -1,0 +1,1 @@
+[Ideation Techniques](https://docs.google.com/presentation/d/1ZOyM9-3inpQrPrrhggZ1kd709knbeVaymNkWLoj_J7w/edit#slide=id.g7f894025ec_0_0)

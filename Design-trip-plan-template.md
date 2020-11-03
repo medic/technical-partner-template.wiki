@@ -1,0 +1,1 @@
+[Design trip plan template](https://docs.google.com/document/d/1GUblIBaamWcX4aL4UEfYsojlgwogGv8mOEAoj8XZ7FA/edit#)

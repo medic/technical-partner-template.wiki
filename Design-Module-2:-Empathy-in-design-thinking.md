@@ -1,0 +1,1 @@
+[Empathy in design thinking](https://docs.google.com/presentation/d/17Csu13wjuRT2yOD2dCAm7NF0217R6_lVUjSlfTunOww/edit#slide=id.g7276789c57_0_185)

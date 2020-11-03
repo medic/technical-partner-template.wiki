@@ -1,0 +1,1 @@
+[Sample interview guide](https://docs.google.com/document/d/1UJCwE7WClxr4x-Yh0YmMuJDP8MIx8FPKbwvuJRHqNxQ/edit)

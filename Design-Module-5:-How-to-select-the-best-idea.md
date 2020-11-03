@@ -1,0 +1,1 @@
+[How to select the best idea](https://docs.google.com/presentation/d/1gwryuK4ztUnMJX70K8L8h8KTeABDkOSwNobBl8Xrb5c/edit#slide=id.g7f894025ec_0_0)

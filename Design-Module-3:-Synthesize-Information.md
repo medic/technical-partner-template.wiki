@@ -1,0 +1,1 @@
+[Synthesizing information](https://docs.google.com/presentation/d/1P0fLz7Obea0m7hI4fHnp-mNjaM7nxzIqKceiztDgO3Q/edit#slide=id.g72a1b7fbab_0_133)
