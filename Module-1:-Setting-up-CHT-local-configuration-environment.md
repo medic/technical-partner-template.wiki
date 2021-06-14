@@ -21,10 +21,11 @@ At the end of the session, participants and teams should be able to:
     - Using medic-conf
 
 ## Facilitator’s guides/decks
-1. Docker
+1. [Training deck](https://docs.google.com/presentation/d/1p7dhIiQP32expvKzwyIh49bmJWEMlsry2-WfSKKFtuc/edit)
+2. Docker
     - [Core Framework guide](https://docs.communityhealthtoolkit.org/core/guides/docker-setup/)
     - [Local Setup tutorial](https://docs.communityhealthtoolkit.org/apps/tutorials/local-setup/)
-2. Medic Project Configurer
+3. Medic Project Configurer
     - [Medic Project Configurer README.md](https://github.com/medic/medic-conf/blob/master/README.md)
 
 ## Resource links
