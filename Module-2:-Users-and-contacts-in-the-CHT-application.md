@@ -3,7 +3,7 @@ In this module, you will learn how to create and edit contacts and their associa
 
 ## Objectives
 At the end of the session, participants and teams should be able to:
-* create contacts (people and places) and their associated users in CHT application
+* create contacts (people and places) and their associated users in a CHT application
 * edit contacts and users and update their associated documents
 
 #### Expected Outcomes
@@ -40,10 +40,11 @@ At the end of the session, participants and teams should be able to:
     - Uploading CSVs
 
 ## Facilitator’s guides/decks
-1. [Introduction to personas](https://docs.communityhealthtoolkit.org/design/personas/)
-2. [Users permissions](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/user-permissions/)
-3. [Contact forms](https://docs.communityhealthtoolkit.org/apps/reference/forms/contact/)
-4. [Seeding data with medic-conf](https://docs.communityhealthtoolkit.org/apps/guides/data/csv-to-docs/)
+1. [Training deck](https://docs.google.com/presentation/d/1zl3PTFrHIGBYx0rzD4FLQrGnlUEqQHfG6DySOiLLOrE/edit)
+2. [Introduction to personas](https://docs.communityhealthtoolkit.org/design/personas/)
+3. [Users permissions](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/user-permissions/)
+4. [Contact forms](https://docs.communityhealthtoolkit.org/apps/reference/forms/contact/)
+5. [Seeding data with medic-conf](https://docs.communityhealthtoolkit.org/apps/guides/data/csv-to-docs/)
 
 ## Tasks
 Set up users and contact forms by following these tutorials:
