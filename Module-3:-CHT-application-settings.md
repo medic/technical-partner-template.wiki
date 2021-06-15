@@ -28,11 +28,12 @@ At the end of the session, participants and teams should be able to:
     - Backup and upload using medic-conf
 
 ## Facilitator’s guides/decks
-1. [App settings](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/)
-2. [Users permissions](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/user-permissions/)
-3. [Configurable hierarchy](https://docs.communityhealthtoolkit.org/apps/concepts/hierarchy/)
-4. [Configuring transitions](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/transitions/)
-5. [App settings support on medic-conf](https://github.com/medic/medic-conf#settings)
+1. [Training deck](https://docs.google.com/presentation/d/1nqvuVEUtnhaSnoziLcsjUpmP07A169PCIwv6Qe5m66U/edit)
+2. [App settings](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/)
+3. [Users permissions](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/user-permissions/)
+4. [Configurable hierarchy](https://docs.communityhealthtoolkit.org/apps/concepts/hierarchy/)
+5. [Configuring transitions](https://docs.communityhealthtoolkit.org/apps/reference/app-settings/transitions/)
+6. [App settings support on medic-conf](https://github.com/medic/medic-conf#settings)
 
 ## Tasks
 Set up `app_settings.json` by following this tutorial:
