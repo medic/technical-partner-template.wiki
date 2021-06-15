@@ -21,7 +21,7 @@ Section 2: App Building
 4. [CHT application SMS forms and SMS schedules](https://github.com/medic/technical-partner-template/wiki/Module-4:-CHT-applications-SMS-forms-and-SMS-schedules)
 5. [CHT application forms](https://github.com/medic/technical-partner-template/wiki/Module-5:-CHT-application-forms)
 6. [CHT application tasks](https://github.com/medic/technical-partner-template/wiki/Module-6:-CHT-application-tasks)
-7. CHT application targets
+7. [CHT application targets](https://github.com/medic/technical-partner-template/wiki/Module-7:-CHT-application-targets)
 8. Contact summaries and condition cards for CHT applications
 9. CHT application testing
 10. Localization of CHT applications
