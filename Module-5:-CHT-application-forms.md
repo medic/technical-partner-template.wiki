@@ -7,7 +7,7 @@ At the end of the session, participants and teams should be able to:
 * configure contact forms that will be used to create different types of contacts for CHT applications
 * configure app forms that will be used for care guides or surveys
 * configure meta information for app forms
-* convert contact forms and app forms to XForms and to upload forms using medic-conf
+* convert contact forms and app forms to XForms and upload forms using medic-conf
 
 
 #### Expected Outcomes
@@ -26,6 +26,7 @@ At the end of the session, participants and teams should be able to:
     - Form properties
 
 ## Facilitator’s guides/decks
+1. [Training deck](https://docs.google.com/presentation/d/1RhdXHkDV9VMbFchMCDkKXfLSPw2IiYVcUI00JqZDqD4/edit)
 1. [XLSForm standard](http://xlsform.org/en/)
 2. [ODK XForms specification](https://getodk.github.io/xforms-spec/)
 3. [App forms](https://docs.communityhealthtoolkit.org/apps/reference/forms/app/)
