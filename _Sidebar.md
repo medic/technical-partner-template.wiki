@@ -22,7 +22,7 @@ Section 2: App Building
 5. [CHT application forms](https://github.com/medic/technical-partner-template/wiki/Module-5:-CHT-application-forms)
 6. [CHT application tasks](https://github.com/medic/technical-partner-template/wiki/Module-6:-CHT-application-tasks)
 7. [CHT application targets](https://github.com/medic/technical-partner-template/wiki/Module-7:-CHT-application-targets)
-8. Contact summaries and condition cards for CHT applications
+8. [Contact summaries and condition cards for CHT applications](https://github.com/medic/technical-partner-template/wiki/Module-8:-Contact-summaries-for-CHT-applications)
 9. CHT application testing
 10. Localization of CHT applications
 11. CHT application graphics
