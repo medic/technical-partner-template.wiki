@@ -1,6 +1,6 @@
 #### CHT Curriculum Guide
 
-* [Home](https://github.com/medic/config-triggerise/wiki)
+* [Home](https://github.com/medic/technical-partner-template/wiki)
 * CHT fundamentals
 
 Section 1: Service Design
